@@ -52,7 +52,6 @@
     },
   ];
 
-
   const finance = [
     {
       name: "Kevin",
@@ -99,7 +98,7 @@
     {
       name: "Hafia",
       role: "Documentation",
-      image: "/images/Hafia.jpeg",
+      image: "/images/Haifa.jpeg",
       linkedin: "https://www.linkedin.com/in/haifa-muhammed-ali-etp-489375380",
     },
   ];
@@ -135,7 +134,7 @@
     {
       name: "Ankitha",
       role: "Technical",
-      image: "/images/Ankitha.png",
+      image: "/images/Ankitha.jpeg",
       linkedin: "https://www.linkedin.com/in/ankitha-s-4333863b5?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     },
     {
@@ -209,22 +208,6 @@
 
     <hr class="border-white/10 mb-20 max-w-6xl mx-auto" />
 
-    <!-- Program Coordinators -->
-    <section>
-      <h2 class="text-3xl md:text-4xl font-bold text-white mb-12 text-center">
-        Program Coordinators
-      </h2>
-      <div
-        class="grid grid-cols-1 sm:grid-cols-2 gap-8 max-w-3xl mx-auto justify-items-center"
-      >
-        {#each programCoordinators as member}
-          <ProfileCard {...member} size="medium" />
-        {/each}
-      </div>
-    </section>
-
-    <hr class="border-white/10 mb-20 max-w-6xl mx-auto" />
-
     <!-- Finance Team -->
     <section class="mb-24">
       <h2 class="text-3xl md:text-4xl font-bold text-white mb-12 text-center">
@@ -239,21 +222,35 @@
 
     <hr class="border-white/10 mb-20 max-w-6xl mx-auto" />
 
-    
-    <!-- Media Team --> 
-    <section class="mb-24"> 
-      <h2 class="text-3xl md:text-4xl font-bold text-white mb-12 text-center"> 
-        Media Team 
-      </h2> 
-      <div 
-        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto justify-items-center" 
-      > 
-        {#each mediaTeam as member} 
-          <ProfileCard {...member} size="medium" /> 
-        {/each} 
-      </div> 
+    <!-- Media Team -->
+    <section class="mb-24">
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-12 text-center">
+        Media Team
+      </h2>
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto justify-items-center"
+      >
+        {#each mediaTeam as member}
+          <ProfileCard {...member} size="medium" />
+        {/each}
+      </div>
     </section>
 
+    <hr class="border-white/10 mb-20 max-w-6xl mx-auto" />
+
+    <!-- Design Team -->
+    <section class="mb-24">
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-12 text-center">
+        Design Team
+      </h2>
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto justify-items-center"
+      >
+        {#each designTeam as member}
+          <ProfileCard {...member} size="medium" />
+        {/each}
+      </div>
+    </section>
 
     <hr class="border-white/10 mb-20 max-w-6xl mx-auto" />
 
@@ -266,22 +263,6 @@
         class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto justify-items-center"
       >
         {#each technicalTeam as member}
-          <ProfileCard {...member} size="medium" />
-        {/each}
-      </div>
-    </section>
-
-    <hr class="border-white/10 mb-20 max-w-6xl mx-auto" />
-
-    <!-- Public Relations Team -->
-    <section class="mb-24">
-      <h2 class="text-3xl md:text-4xl font-bold text-white mb-12 text-center">
-        Public Relations Team
-      </h2>
-      <div
-        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto justify-items-center"
-      >
-        {#each prTeam as member}
           <ProfileCard {...member} size="medium" />
         {/each}
       </div>
