@@ -35,19 +35,19 @@
     {
       name: "Ann",
       role: "ProgramCore",
-      image: "/images/Ann.jpeg,
+      image: "/images/Ann.jpeg",
       linkedin: "https://www.linkedin.com/in/ann-nova-966682380",
     },
     {
       name: "Vinay",
       role: "ProgramCore",
-      image: "/images/Vinay.jpeg,
+      image: "/images/Vinay.jpeg",
       linkedin: "https://www.linkedin.com/in/vinaysnairr/",
     },
     {
       name: "Aaisha",
       role: "ProgramCore",
-      image: "/images/Aaisha.jpeg,
+      image: "/images/Aaisha.jpeg",
       linkedin: "http://www.linkedin.com/in/aaisha-sidhik-",
     },
   ];
@@ -148,7 +148,7 @@
       name: "Abhiram",
       role: "Technical",
       image: "/images/Abhiram.jpeg",
-      linkedin: "http://www.linkedin.com/in/abhiram-a-v,
+      linkedin: "https://www.linkedin.com/in/abhiram-a-v",
     },
   ];
 
